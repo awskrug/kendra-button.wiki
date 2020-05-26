@@ -39,3 +39,9 @@ Adding backend environment dev to AWS Amplify Console app: d298m1p2nkufko
 ...
 
 ```
+
+### 3. Amplify 프로젝트 생성 확인
+```
+$ amplify console
+```
+웹 브라우저가 뜨면서 AWS Console을 통하여 방금 생성한 Amplify 프로젝트 화면으로 이동된다.
