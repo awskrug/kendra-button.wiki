@@ -13,7 +13,7 @@ amplify add auth
 yarn add aws-amplify @aws-amplify/ui-react
 ```
 
-4. withAuthenticator를 `_app.tsx`의 컴포넌트에다가 씌우면 Amplify 자체제공 회원 로그인/가입/비번찾기 화면이 나온다
+4. withAuthenticator를 `pages/_app.tsx`의 컴포넌트에다가 씌우면 Amplify 자체제공 회원 로그인/가입/비번찾기 화면이 나온다
 처음 localhost:3000을 들어가면 Amplify UI가 뜨고, 로그인을 하면 그 이후에 `pages/index.tsx`에 대한 내용이 나오게 된다.
 ```
 import React from 'react';
