@@ -28,3 +28,52 @@ const App = () => (
 
 export default withAuthenticator(App);
 ```
+
+5. `next dev` CLI를 실행해서 개발서버를 켜면, 로그인 UI는 잘 뜨지만, 그 이후에 에러가 나온다.
+![스크린샷 2020-05-30 오후 1 52 38](https://user-images.githubusercontent.com/19166187/83319852-e3388d00-a27c-11ea-998d-ef1aac45e380.png)
+
+6. 5번과 같은 에러 증상에 대한 해결책을 아직까지 찾지 못해서 `withAuthenticator` 방식이 아닌 `AmplifyAuthenticator`, `AmplifySignOut`, `AmplifySignUp` 등의 UI 컴포넌트를 직접 import해서 사용하기로 했다
+```
+import {
+  AmplifyAuthenticator,
+  AmplifySignIn,
+  AmplifySignOut,
+  AmplifySignUp,
+} from '@aws-amplify/ui-react';
+
+const Authenticator = ({ children }) => {
+  return (
+    <AmplifyAuthenticator usernameAlias='email'>
+      <AmplifySignUp
+        slot='sign-up'
+        usernameAlias='email'
+        formFields={[
+          {
+            type: 'email',
+            label: 'Custom email Label',
+            placeholder: 'custom email placeholder',
+            required: true,
+          },
+          {
+            type: 'password',
+            label: 'Custom Password Label',
+            placeholder: 'custom password placeholder',
+            required: true,
+          },
+          {
+            type: 'phone_number',
+            label: 'Custom Phone Label',
+            placeholder: 'custom Phone placeholder',
+            required: false,
+          },
+        ]}
+      />
+      <AmplifySignOut />
+      {children}
+    </AmplifyAuthenticator>
+  );
+};
+
+export { Authenticator };
+
+```
