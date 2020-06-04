@@ -14,10 +14,10 @@ region=ap-northeast-2
 ```
 
 ## 2. Amplify CLI로 프로젝트 생성
-`frontend` 폴더 안에서 프로젝트를 생성한다
+`frontend/kendra-button-front` 폴더 안에서 프로젝트를 생성한다
 
 ```
-$ amplify init                                                                                               [22:57:32]
+$ amplify init
 Note: It is recommended to run this command from the root of your app directory
 ? Enter a name for the project kendrabutton
 ? Enter a name for the environment dev
@@ -25,9 +25,9 @@ Note: It is recommended to run this command from the root of your app directory
 ? Choose the type of app that you're building javascript
 Please tell us about your project
 ? What javascript framework are you using react
-? Source Directory Path:  kendra-button-front
-? Distribution Directory Path: kendra-button-front/out
-? Build Command:  yarn export
+? Source Directory Path:  src
+? Distribution Directory Path: out
+? Build Command:  npm run-script build
 ? Start Command: npm run-script start
 Using default provider  awscloudformation
 
