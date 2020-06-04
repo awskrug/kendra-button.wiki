@@ -13,7 +13,7 @@ NotFoundException: App `{내가 지운 amplify app id}` not found.
     at Object.extractError (/Users/geoseong/.npm-packages/lib/node_modules/@aws-amplify/cli/node_modules/aws-sdk/lib/protocol/json.js:51:27)
 ```
 
-- `frontend/amplify/backend/amplify-meta.json`, `frontend/amplify/team-provider-info.json`에 보면 내가 지운 amplify app id인 `AmplifyAppId` 잔재가 남아 있다.
+- `frontend/amplify/backend/amplify-meta.json`, `frontend/amplify/team-provider-info.json`, 그리고 `frontend/amplify/#current-cloud-backend/amplify-meta.json`에 보면 내가 지운 amplify app id인 `AmplifyAppId` 잔재가 남아 있다.
 ```
   "AmplifyAppId": "{내가 지운 amplify app id}"
 ```
@@ -23,7 +23,7 @@ NotFoundException: App `{내가 지운 amplify app id}` not found.
   - 생성 후 좌측 메뉴를 펼쳐서 General을 들어간 후, `App ARN`에 있는 것 중 가장 마지막에 있는 id부분을 Copy한다.
     - `arn:aws:amplify:{region}:{account}:apps/{새로추가된 amplify id}`
 
-- `frontend/amplify/backend/amplify-meta.json`, `frontend/amplify/team-provider-info.json`에 남아 있는 잔재`AmplifyAppId` 를 새로운 amplify id로 바꿔치기 해 본다.
+- `frontend/amplify/backend/amplify-meta.json`, `frontend/amplify/team-provider-info.json`, `frontend/amplify/#current-cloud-backend/amplify-meta.json`에 남아 있는 잔재`AmplifyAppId` 를 새로운 amplify id로 바꿔치기 해 본다.
 ```
   "AmplifyAppId": "{내가 지운 amplify app id}"
 ```
