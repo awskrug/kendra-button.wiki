@@ -1,3 +1,7 @@
+## 따라하기
+그대로 따라했다. 앱 이름 빼고..
+- [YouTube Tutorial: Amplify Console Hosting - Manual Deploys from the Amplify CLI](https://www.youtube.com/watch?v=CBqXEx22oy4)
+
 ## error log
 - 내가 amplify web console에서 amplify project를 삭제한 이후에 시도 해 본 것이다..
 ```
