@@ -9,3 +9,5 @@
       1. 이 옵션은 Manual로 입력하자 -> `Distribution Directory Path: src/out`
 1. npm install (or yarn)
 1. npm start (or yarn start)
+
+- 위의 amplify 설정 확인 및 변경은 `frontend/kendra-button-front/amplify/.config/project-config.json`에서 확인 가능
