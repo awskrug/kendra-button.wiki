@@ -37,6 +37,10 @@ $ amplify add hosting
 You have already connected branches to your Amplify Console app. Please visit the Amplify Console to manage your branches.
 ```
 
-CloudFormation의 Stack의 Resources나 Output, Parameter, Template 어디에도 기존의 남아 있는 잔재 `AmplifyAppId`가 없었다. `AmplifyAppId` 자체가 없다. 연결이 안되어 있는 것 같아 보인다.
+- CloudFormation의 Stack의 Resources나 Output, Parameter, Template 어디에도 기존의 남아 있는 잔재 `AmplifyAppId`가 없었다. `AmplifyAppId` 자체가 없다. 연결이 안되어 있는 것 같아 보인다.
 
-... 더 파봐야겠다
+- 그치만 분명 `amplify add hosting`을 하기 전에는 `frontend/amplify/backend/amplify-meta.json`, `frontend/amplify/team-provider-info.json`, `frontend/amplify/#current-cloud-backend/amplify-meta.json`의 `AmplifyAppId` 값을 새로운 amplify id로 바꿔치기 했는데도 `amplify add hosting` 실행을 하면 예전 `AmplifyAppId` 값으로 되돌려져 있다.
+
+- **연결 고리를 찾지 못하겠다.** Manual하게 바꾸는 방법도 모르겠다.
+
+- 프로젝트를 지우고 다시 할 수 밖에...
