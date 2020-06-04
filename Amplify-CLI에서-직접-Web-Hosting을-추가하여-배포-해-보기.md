@@ -27,3 +27,14 @@ NotFoundException: App `{내가 지운 amplify app id}` not found.
 ```
   "AmplifyAppId": "{내가 지운 amplify app id}"
 ```
+
+- 이제 다시 web hosting을 cli로 추가 해 보자.
+```
+$ amplify add hosting
+
+? Select the plugin module to execute Hosting with Amplify Console (Managed hosting with custom domains, Continuous deployment)
+
+You have already connected branches to your Amplify Console app. Please visit the Amplify Console to manage your branches.
+```
+
+... 더 파봐야겠다
