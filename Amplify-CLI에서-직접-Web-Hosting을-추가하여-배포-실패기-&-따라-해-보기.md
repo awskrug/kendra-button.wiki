@@ -40,6 +40,8 @@ $ amplify add hosting
 
 You have already connected branches to your Amplify Console app. Please visit the Amplify Console to manage your branches.
 ```
+- 요건 이미 콘솔에 세팅 해 놨으니 아무런 액션도 안했다는 것이다.
+- 그래서 `amplify pull` 을 해 보았으나 역시 아무런 반응이 없었다.
 
 - CloudFormation의 Stack의 Resources나 Output, Parameter, Template 어디에도 기존의 남아 있는 잔재 `AmplifyAppId`가 없었다. `AmplifyAppId` 자체가 없다. 연결이 안되어 있는 것 같아 보인다.
 
