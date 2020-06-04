@@ -10,7 +10,7 @@ aws_secret_access_key=*****
 - 이 세팅을 해야 Amplify CLI로 프로필을 고를 때 목록에 나온다.
 ```
 [profile kendra-geoseong]
-region=ap-northeast-2
+region=us-west-2
 ```
 
 ## 2. Amplify CLI로 프로젝트 생성
