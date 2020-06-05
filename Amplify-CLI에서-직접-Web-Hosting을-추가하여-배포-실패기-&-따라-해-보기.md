@@ -4,6 +4,8 @@
 
 ### Git-based deployment
 - [`(딱 우리 환경)` YouTube Tutorial: Deploying a Next app to AWS with AWS Amplify Git-based deployments](https://www.youtube.com/watch?v=g-63px0PtTg)
+  - 그치만 Amplify CLI로 Amplify 프로젝트를 묶을 수 있는 튜토리얼은 아님. 웹 콘솔에서 세팅을 하고 있음. 이렇게 웹 콘솔에서 세팅하면 `amplify pull`을 해도 **Web Hosting** 리소스가 받아지지를 않아서 완전 관리가 되지 않음
+
 ### Manual Deployment
 - [YouTube Tutorial: Amplify Console Hosting - Manual Deploys from the Amplify CLI](https://www.youtube.com/watch?v=CBqXEx22oy4)
 
