@@ -11,6 +11,9 @@
 
 ### Previews: GitHub repo의 PR 'check' 탭과 Amplify web hosting 앱을 연동시키기
 - [YouTube Tutorial: How to Enable Pull Request Previews with Amplify Console Hosting](https://www.youtube.com/watch?v=NMln6UpcodE)
+![스크린샷 2020-06-06 오전 1 29 17](https://user-images.githubusercontent.com/19166187/83901187-4fdbec00-a795-11ea-9026-e851151907e2.png)
+![스크린샷 2020-06-06 오전 1 29 59](https://user-images.githubusercontent.com/19166187/83901177-4c486500-a795-11ea-8c2b-efdbdb782706.png)
+
 
 ## error log
 - 내가 amplify web console에서 amplify project를 삭제한 이후에 시도 해 본 것이다..
