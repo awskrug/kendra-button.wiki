@@ -1,6 +1,10 @@
 ## 따라하기
 그대로 따라했다. 앱 이름 빼고..
 그 전에 밑에 error log를 먼저 정독해서 반면교사를 삼길 바란다..
+
+### Tutorial
+- [`(딱 우리 환경)` YouTube Tutorial: Deploying a Next app to AWS with AWS Amplify Git-based deployments](https://www.youtube.com/watch?v=g-63px0PtTg)
+### Manual Deployment
 - [YouTube Tutorial: Amplify Console Hosting - Manual Deploys from the Amplify CLI](https://www.youtube.com/watch?v=CBqXEx22oy4)
 
 ## error log
