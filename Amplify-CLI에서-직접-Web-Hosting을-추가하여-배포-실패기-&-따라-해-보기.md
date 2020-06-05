@@ -9,6 +9,9 @@
 ### Manual Deployment
 - [YouTube Tutorial: Amplify Console Hosting - Manual Deploys from the Amplify CLI](https://www.youtube.com/watch?v=CBqXEx22oy4)
 
+### Previews: GitHub repo의 PR 'check' 탭과 Amplify web hosting 앱을 연동시키기
+- [YouTube Tutorial: How to Enable Pull Request Previews with Amplify Console Hosting](https://www.youtube.com/watch?v=NMln6UpcodE)
+
 ## error log
 - 내가 amplify web console에서 amplify project를 삭제한 이후에 시도 해 본 것이다..
   - 이유는 amplify cli로 `amplify pull`을 해서 `Web Hosting`에 대한 관리를 하려고 했는데, 직접 CLI로 생성했던 `Auth`만 있고 Web Hosting은 받아와 지지 않았다.
