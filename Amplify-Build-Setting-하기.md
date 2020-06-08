@@ -48,3 +48,9 @@ amplifyPush --environment dev
 지금까지 무작정 따라했는데, 보니까 백엔드 배포를 위한 스크립트를 하고 있었다.
 
 나는 이미 백엔드 배포를 완료 했고, 빌드 이미지 안에 amplify pull 을 통해서 숨겨진 amplify 프로젝트를 받아오기만 하면 된다..
+
+amplify 빌드 이미지에서 amplify pull 을 인식하지 못했던 기억을 되살려서..
+
+Build Image setting에서 Amplify CLI 패키지를 추가했다.
+
+<img width="615" alt="스크린샷 2020-06-09 오전 2 01 39" src="https://user-images.githubusercontent.com/19166187/84059241-33d68580-a9f5-11ea-8b77-b19b2febfc79.png">
