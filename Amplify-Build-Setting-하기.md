@@ -31,3 +31,14 @@ Error: AWS access credentials can not be found.
 
 - IAM에서 직접 Role 생성 후 Amplify General setting에 생성한 Role 붙이기: 여기서부터 정말 맘에 안듦..
   - [AWS문서: 애플리케이션 연결 시 Amplify 콘솔에 서비스 역할 추가](https://docs.aws.amazon.com/ko_kr/amplify/latest/userguide/how-to-service-role-amplify-console.html)
+
+### ampliyPush 스크립트 동작
+```
+amplifyPush --environment dev
+```
+
+- Amplify 빌드 이미지 내에서 이 명령이 실행되면, 새로운 amplify 리소스가 CloudFormation를 통해서 새로 생성된다..
+- 그러다가 자체적으로 에러가 나온다.
+<img width="724" alt="스크린샷 2020-06-09 오전 1 16 52" src="https://user-images.githubusercontent.com/19166187/84054846-eeaf5500-a9ee-11ea-92c9-4c291f3fa136.png">
+
+  - UpdateRolesWithIDPFunction: The runtime parameter of nodejs8.10 is no longer supported for creating or updating AWS Lambda functions. We recommend you use the new runtime (nodejs12.x) while creating or updating functions. (Service: AWSLambdaInternal; Status Code: 400; Error Code: InvalidParameterValueException; Request ID: 1e17a1bb-87d9-4ba4-b330-edb071157b10)
