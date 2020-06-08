@@ -23,7 +23,11 @@ amplifyPush --environment dev
 Your app does not have a role and you're attempting to interact with AWS resources
 In order for you to interact with AWS resources you need to attach a role to your app. This can be done in the General Settings page in the console
 ```
+
 - 빌드 이미지 내에서의 주요 에러
 ```
 Error: AWS access credentials can not be found.
 ```
+
+- IAM에서 직접 Role 생성 후 Amplify General setting에 생성한 Role 붙이기: 여기서부터 정말 맘에 안듦..
+  - [AWS문서: 애플리케이션 연결 시 Amplify 콘솔에 서비스 역할 추가](https://docs.aws.amazon.com/ko_kr/amplify/latest/userguide/how-to-service-role-amplify-console.html)
