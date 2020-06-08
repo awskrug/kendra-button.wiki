@@ -1,0 +1,17 @@
+현재 백엔드와 프론트엔드가 혼재해 있는 mono repo에선 Amplify Build Setting이 아주 까다롭다
+
+특히 aws-exports.js파일의 경로를 찾지 못하는 경우가 발생되는데,
+```
+Module not found: Can't resolve '../aws-exports' in '/codebuild/output/src380284122/src/kendra-button/frontend/kendra-button-front/src/pages'
+```
+
+### amplify.yml 세팅
+이럴 땐 특정 폴더를 들어가서 amplify의 환경을 받아오는 스크립트가 필요하다... 그런데 이렇게 알아보면서 굳이 이런 수고스러운 세팅을 왜 해야 하나 라는 불만이 넘쳤다
+
+- [AWS문서: 프런트엔드와 함께 백엔드 배포](https://docs.aws.amazon.com/ko_kr/amplify/latest/userguide/build-settings.html#frontend-with-backend)
+
+### amplifyPush 스크립트 사용
+- [amplifyPush 스크립트 사용법](https://gist.github.com/swaminator/7408de774e24ecf031d0d9928f1fbae5)
+```
+amplifyPush --environment dev
+```
