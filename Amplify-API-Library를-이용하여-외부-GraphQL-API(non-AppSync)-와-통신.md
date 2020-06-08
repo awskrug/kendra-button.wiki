@@ -5,4 +5,4 @@
 ### 외부 GraphQL API에 Header를 넣어서 호출시키는 방법
 - Lambda에 세팅해 놓았고,
 - Cognito User Pool의 jwt token을 Authorization 헤더에 넣어서 호출하는 방법
-[How to deploy an Apollo GraphQL server running in AWS Lambda with Amplify Functions](https://www.youtube.com/watch?v=IFl7cEToXxI)
+  - [How to deploy an Apollo GraphQL server running in AWS Lambda with Amplify Functions](https://www.youtube.com/watch?v=IFl7cEToXxI)
