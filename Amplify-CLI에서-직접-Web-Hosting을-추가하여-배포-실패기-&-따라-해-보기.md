@@ -5,6 +5,8 @@
 ### Git-based deployment
 - [`(딱 우리 환경)` YouTube Tutorial: Deploying a Next app to AWS with AWS Amplify Git-based deployments](https://www.youtube.com/watch?v=g-63px0PtTg)
   - build setting(`amplify.yml`)은 연결된 리포지토리의 루트 경로에 위치를 시켜 놓으면 그것을 읽어서 빌드 및 배포를 진행한다.
+  - [관련 AWS Document](https://docs.aws.amazon.com/amplify/latest/userguide/getting-started.html#step-2-confirm-build-settings-for-the-front-end)
+    > Important: Verify that the build commands and build output directory (that is, artifacts > baseDirectory) is accurate. If you need to modify this information, choose Edit to open the YML editor. You can save your build settings on our servers, or you can download the YML and add it to the root of your repo (for monorepos, store the YML at the app’s root directory).
 
 ### Manual Deployment
 - [YouTube Tutorial: Amplify Console Hosting - Manual Deploys from the Amplify CLI](https://www.youtube.com/watch?v=CBqXEx22oy4)
