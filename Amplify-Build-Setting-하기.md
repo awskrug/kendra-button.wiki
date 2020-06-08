@@ -15,3 +15,14 @@ Module not found: Can't resolve '../aws-exports' in '/codebuild/output/src380284
 ```
 amplifyPush --environment dev
 ```
+
+- 이후 빌드 시 콘솔 내 에러
+```
+Your app does not have a role and you're attempting to interact with AWS resources
+In order for you to interact with AWS resources you need to attach a role to your app. This can be done in the General Settings page in the console
+
+```
+- 빌드 이미지 내에서의 주요 에러
+```
+Error: AWS access credentials can not be found.
+```
