@@ -54,3 +54,12 @@ amplify 빌드 이미지에서 amplify pull 을 인식하지 못했던 기억을
 Build Image setting에서 Amplify CLI 패키지를 추가했다.
 
 <img width="615" alt="스크린샷 2020-06-09 오전 2 01 39" src="https://user-images.githubusercontent.com/19166187/84059241-33d68580-a9f5-11ea-8b77-b19b2febfc79.png">
+
+...
+
+10분이 지나도 멈춰있길래 실패한듯 하다.
+
+<img width="1046" alt="스크린샷 2020-06-09 오전 2 17 13" src="https://user-images.githubusercontent.com/19166187/84060527-59648e80-a9f7-11ea-8f4d-678cc434fc15.png">
+
+
+그래서 Amplify Discord에 질문을 올렸다.
