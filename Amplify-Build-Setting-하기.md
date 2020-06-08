@@ -6,7 +6,7 @@ Module not found: Can't resolve '../aws-exports' in '/codebuild/output/src380284
 ```
 
 ### amplify.yml 세팅
-이럴 땐 특정 폴더를 들어가서 amplify의 환경을 받아오는 스크립트가 필요하다... 그런데 이렇게 알아보면서 굳이 이런 수고스러운 세팅을 왜 해야 하나 라는 불만이 넘쳤다
+이럴 땐 특정 폴더를 들어가서 amplify의 환경을 받아오는 스크립트가 필요하다... 그런데 이렇게 알아보면서 굳이 이런 수고스러운 세팅을 왜 해야 하나 라는 불만이 넘쳤다.
 
 - [AWS문서: 프런트엔드와 함께 백엔드 배포](https://docs.aws.amazon.com/ko_kr/amplify/latest/userguide/build-settings.html#frontend-with-backend)
 
@@ -42,3 +42,9 @@ amplifyPush --environment dev
 <img width="724" alt="스크린샷 2020-06-09 오전 1 16 52" src="https://user-images.githubusercontent.com/19166187/84054846-eeaf5500-a9ee-11ea-92c9-4c291f3fa136.png">
 
   - UpdateRolesWithIDPFunction: The runtime parameter of nodejs8.10 is no longer supported for creating or updating AWS Lambda functions. We recommend you use the new runtime (nodejs12.x) while creating or updating functions. (Service: AWSLambdaInternal; Status Code: 400; Error Code: InvalidParameterValueException; Request ID: 1e17a1bb-87d9-4ba4-b330-edb071157b10)
+
+---
+
+지금까지 무작정 따라했는데, 보니까 백엔드 배포를 위한 스크립트를 하고 있었다.
+
+나는 이미 백엔드 배포를 완료 했고, 빌드 이미지 안에 amplify pull 을 통해서 숨겨진 amplify 프로젝트를 받아오기만 하면 된다..
