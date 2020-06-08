@@ -17,10 +17,11 @@ amplifyPush --environment dev
 ```
 
 - 이후 빌드 시 콘솔 내 에러
+<img width="1326" alt="스크린샷 2020-06-09 오전 12 50 54" src="https://user-images.githubusercontent.com/19166187/84052319-5ebbdc00-a9eb-11ea-8363-176e50ef399f.png">
+
 ```
 Your app does not have a role and you're attempting to interact with AWS resources
 In order for you to interact with AWS resources you need to attach a role to your app. This can be done in the General Settings page in the console
-
 ```
 - 빌드 이미지 내에서의 주요 에러
 ```
