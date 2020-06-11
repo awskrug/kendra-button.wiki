@@ -1,6 +1,10 @@
+`Amplify Web Hosting(Continuous Git-Deployment) 유형`에서 빌드 이미지 안에서 aws-exports.js를 받지를 못해서 하게 된 액션임..
+
 amplify cli 한방에 환경파일들 받아오는 CLI입니다
 
 $ 로 시작하는 게 세팅된 환경변수 입니다 Amplify의 Environment Variables에서 직접 추가 해준 것들이죠..
+
+[AWS 시스템 내장 환경변수: Amplify Console Environment Variables](https://docs.aws.amazon.com/amplify/latest/userguide/environment-variables.html#amplify-console-environment-variables)
 
 ```
 AMPLIFY="{\
