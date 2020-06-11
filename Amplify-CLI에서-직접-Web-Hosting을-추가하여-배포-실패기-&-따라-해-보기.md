@@ -21,6 +21,7 @@
 - 내가 amplify web console에서 amplify project를 삭제한 이후에 시도 해 본 것이다..
   - 이유는 amplify cli로 `amplify pull`을 해서 `Web Hosting`에 대한 관리를 하려고 했는데, 직접 CLI로 생성했던 `Auth`만 있고 Web Hosting은 받아와 지지 않았다.
   - 그래서 프로젝트를 다시 지우고 amplify cli로 직접 Web Hosting을 만들어보고자 함이 프로젝트를 삭제한 이유이다.
+    - 다 내가 몰라서 삽질 한 것이다..
 ```
 $ amplify add hosting
 
