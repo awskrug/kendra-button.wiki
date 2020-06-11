@@ -1,4 +1,7 @@
-amplify cli 한방에 환경파일들 받아오는 CLI입니다 ㅎ 이렇게 해도 추가로 물어보는 것 없이 amplify 세팅 파일 다 받아오네요
+amplify cli 한방에 환경파일들 받아오는 CLI입니다
+
+$ 로 시작하는 게 세팅된 환경변수 입니다 Amplify의 Environment Variables에서 직접 추가 해준 것들이죠..
+
 ```
 AMPLIFY="{\
 \"projectName\":\"$PROJECT_NAME\",\
