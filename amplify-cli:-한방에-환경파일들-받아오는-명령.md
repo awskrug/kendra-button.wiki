@@ -9,7 +9,7 @@ $ 로 시작하는 게 세팅된 환경변수 입니다 Amplify의 Environment V
 ```
 AMPLIFY="{\
 \"projectName\":\"$PROJECT_NAME\",\
-\"appId\":\"$APP_ID\",\
+\"appId\":\"$AWS_APP_ID\",\
 \"envName\":\"$ENV_NAME\",\
 \"defaultEditor\":\"code\"\
 }"
