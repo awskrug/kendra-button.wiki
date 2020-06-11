@@ -29,3 +29,9 @@ amplify pull \
 --providers $PROVIDERS \
 --yes
 ```
+
+빈 폴더를 만들고 그 안에서 실험을 해봤다..
+
+이후에 이렇게 파일들이 잘 받아진 것을 확인했다.
+
+<img width="479" alt="스크린샷 2020-06-11 오후 11 29 35" src="https://user-images.githubusercontent.com/19166187/84400621-39261100-ac3d-11ea-81c8-4eccd9a68c49.png">
