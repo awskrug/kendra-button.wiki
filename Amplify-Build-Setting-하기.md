@@ -62,4 +62,6 @@ Build Image setting에서 Amplify CLI 패키지를 추가했다.
 <img width="1046" alt="스크린샷 2020-06-09 오전 2 17 13" src="https://user-images.githubusercontent.com/19166187/84060527-59648e80-a9f7-11ea-8f4d-678cc434fc15.png">
 
 
-그래서 Amplify Discord에 질문을 올렸다.
+그래서 Amplify Discord에 질문을 올렸다. 반응이 없었다.
+
+그래서 삽질한 내역을 정리해서 [amplify-console의 issue](https://github.com/aws-amplify/amplify-console/issues/750)에 올렸고 답변을 기다리고 있다.
