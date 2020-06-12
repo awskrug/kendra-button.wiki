@@ -12,7 +12,7 @@ https://docs.aws.amazon.com/cli/latest/userguide/cli-multiple-profiles.html
 
 ? Do you want to use an AWS profile? `Yes`
 
-? Please choose the profile you want to use [**`현재 AWS Profile 상태 확인해서 양자택일하기 참조`**](#현재_AWS_Profile_상태_확인해서_양자택일하기)
+? Please choose the profile you want to use [**`현재 AWS Profile 상태 확인해서 양자택일하기 참조`**](#현재-AWS-Profile-상태-확인해서-양자택일하기)
 
 ? Which app are you working on? `[kendra-button 프로젝트 목록에서 선택]`
 
