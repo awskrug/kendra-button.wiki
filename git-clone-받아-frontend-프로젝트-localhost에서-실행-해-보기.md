@@ -56,5 +56,6 @@ Run 'amplify pull' to sync upstream changes.
 ### frontend debugging
 `$ npm start (or yarn start)`
 
+### * Amplify 프로젝트 재설정법
 - 위의 amplify 설정 확인은 `frontend/kendra-button-front/amplify/.config/project-config.json`에서 확인 가능
 - 설정 변경은 `amplify configure project` CLI로 가능
