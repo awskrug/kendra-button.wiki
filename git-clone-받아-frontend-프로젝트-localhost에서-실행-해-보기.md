@@ -2,7 +2,7 @@
 `$ git clone https://github.com/awskrug/kendra-button.git`
 
 ### frontend 프로젝트 폴더로 이동
-`$ cd frontend/kendra-button-front`
+`$ cd kendra-button/frontend/kendra-button-front`
 
 ### Amplify 프로젝트 리소스 받아오기
 $ amplify pull
