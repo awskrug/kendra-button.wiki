@@ -23,7 +23,9 @@ const client = new AWSAppSyncClient({
 ```
 
 ### Amplify 만으로 사용
-[Medium: Introducing the AWS Amplify GraphQL Client](https://medium.com/@dabit3/introducing-the-aws-amplify-graphql-client-8a1a1e514fde)
+- [Amplify Docs: Set Custom Request Headers for non-AppSync GraphQL APIs](https://docs.amplify.aws/lib/graphqlapi/create-or-re-use-existing-backend/q/platform/js#set-custom-request-headers-for-non-appsync-graphql-apis)
+- [Medium: Introducing the AWS Amplify GraphQL Client](https://medium.com/@dabit3/introducing-the-aws-amplify-graphql-client-8a1a1e514fde)
+
 ```js
 Amplify.configure({
   API: {
