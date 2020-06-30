@@ -21,6 +21,7 @@
 - 참고자료
   - [AWS Docs: CloudFormation-Fn::ImportValue](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-importvalue.html)
 
+
 - frontend/kendra-button-front/amplify/backend/function/kendrabuttonhosting28eb127dPreSignup/kendrabuttonhosting28eb127dPreSignup-cloudformation-template.json
   ```json
     "lambdaexecutionpolicy": {
@@ -67,3 +68,6 @@
       }
     }
   ```
+
+### 주의
+import하려는 value는 이미 배포된 CloudFormation에서 가져와 사용하는 것이기 때문에, Output Export 설정을 함과 동시에 Fn::ImportValue를 사용한다면 에러가 나온다.
