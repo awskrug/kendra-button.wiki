@@ -1,3 +1,22 @@
-## 참고자료
-- [AWS Docs: CloudFormation-Outputs](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/outputs-section-structure.html)
-- [AWS Docs: CloudFormation-Fn::ImportValue](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-importvalue.html)
+## Output Value Export하기
+- 참고자료
+  - [AWS Docs: CloudFormation-Outputs](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/outputs-section-structure.html)
+
+- frontend/kendra-button-front/amplify/backend/auth/kendrabuttonhosting28eb127d/kendrabuttonhosting28eb127d-cloudformation-template.yml
+  ```yml
+  Outputs :
+    ...
+    UserPoolId:
+      Value: !Ref 'UserPool'
+      Description:  Id for the user pool
+      Export:
+        Name: "kendraUserpoolId"
+  ```
+- amplify push
+- AWS console의 Cloudformation에서 직접 확인
+  <img width="995" alt="스크린샷 2020-07-01 오전 12 32 39" src="https://user-images.githubusercontent.com/19166187/86146658-79d5c380-bb33-11ea-91ca-5c6209867f7e.png">
+
+
+## Export된 Value Import 해 오기
+- 참고자료
+  - [AWS Docs: CloudFormation-Fn::ImportValue](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-importvalue.html)
