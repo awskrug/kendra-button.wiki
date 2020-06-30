@@ -20,3 +20,50 @@
 ## Export된 Value Import 해 오기
 - 참고자료
   - [AWS Docs: CloudFormation-Fn::ImportValue](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-importvalue.html)
+
+- frontend/kendra-button-front/amplify/backend/function/kendrabuttonhosting28eb127dPreSignup/kendrabuttonhosting28eb127dPreSignup-cloudformation-template.json
+  ```json
+    "lambdaexecutionpolicy": {
+      "DependsOn": [
+        "LambdaExecutionRole"
+      ],
+      "Type": "AWS::IAM::Policy",
+      "Properties": {
+        "PolicyName": "lambda-execution-policy",
+        "Roles": [
+          {
+            "Ref": "LambdaExecutionRole"
+          }
+        ],
+        "PolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            ...
+            {
+              "Effect": "Allow",
+              "Action": [
+                "cognito-idp:ListUsers",
+                "cognito-idp:AdminLinkProviderForUser"
+              ],
+              "Resource": {
+                "Fn::Sub": [
+                  "arn:aws:cognito-idp:${region}:${account}:userpool/${userpool}",
+                  {
+                    "region": {
+                      "Ref": "AWS::Region"
+                    },
+                    "account": {
+                      "Ref": "AWS::AccountId"
+                    },
+                    "userpool": {
+                      "Fn::ImportValue": "kendraUserpoolId"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  ```
