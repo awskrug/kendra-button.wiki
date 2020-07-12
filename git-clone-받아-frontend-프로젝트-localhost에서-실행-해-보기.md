@@ -51,10 +51,10 @@ Run 'amplify pull' to sync upstream changes.
       1. 이 옵션은 Manual로 입력하자 -> `Distribution Directory Path: src/out`
 
 ### 패키지(node_modules) 설치
-`$ npm install (or yarn)`
+`$ yarn (or npm install)`
 
 ### frontend debugging
-`$ npm start (or yarn start)`
+`$ yarn start (or npm start)`
 
 ### * Amplify 프로젝트 재설정법
 - 위의 amplify 설정 확인은 `frontend/kendra-button-front/amplify/.config/project-config.json`에서 확인 가능
