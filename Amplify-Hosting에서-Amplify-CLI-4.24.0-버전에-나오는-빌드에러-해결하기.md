@@ -4,6 +4,14 @@
 - https://github.com/aws-amplify/amplify-console/issues/206#issuecomment-570919425
 
 
+1. Amplify Console에서 환경변수를 넣는다
+```
+FACEBOOK_APP_ID
+FACEBOOK_APP_SECRET
+GOOGLE_APP_ID
+GOOGLE_APP_SECRET
+```
+
 1. custom한 shell script파일을 만든다.
 
 **amplfypush.sh**
@@ -131,7 +139,7 @@ else
 fi
 ```
 
-2. amplify.yml에 위 sh파일을 실행하는 커맨드를 추가한다
+1. amplify.yml에 위 sh파일을 실행하는 커맨드를 추가한다
 ```yml
 version: 0.1
 backend:
