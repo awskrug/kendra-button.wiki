@@ -2,7 +2,7 @@
 
 - https://github.com/aws-amplify/amplify-console/issues/206#issuecomment-568298827
 - https://github.com/aws-amplify/amplify-console/issues/206#issuecomment-570919425
-
+- https://github.com/aws-amplify/amplify-console/issues/206#issuecomment-650689777
 
 1. Amplify Console에서 환경변수를 넣는다
 ```
@@ -141,7 +141,7 @@ fi
 
 1. amplify.yml에 위 sh파일을 실행하는 커맨드를 추가한다
 ```yml
-version: 0.1
+version: 1
 backend:
   phases:
     build:
