@@ -2,11 +2,16 @@
 - [Getting Started: AUTHENTICATION](https://docs.amplify.aws/lib/auth/getting-started/q/platform/js#authentication-with-amplify)
 
 1. 프로젝트의 `frontend` 폴더에 들어가서 Amplify CLI를 입력한다
+
+- [Getting Started: Authentication with Amplify](https://docs.amplify.aws/lib/auth/getting-started/q/platform/js#authentication-with-amplify)
 ```
 amplify add auth
-```
+...
 
-// TODO: 상세 CLI log 쓰기
+? Do you want to use the default authentication and security configuration? Default configuration
+? How do you want users to be able to sign in? Username
+? Do you want to configure advanced settings?  No, I am done.
+```
 
 2. CloudFormation에 amplify 리소스 생성시키는 Stack이 만들어지면서 Cognito UserPool이 생성된다.
 
