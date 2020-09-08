@@ -6,6 +6,8 @@
 amplify add auth
 ```
 
+// TODO: 상세 CLI log 쓰기
+
 2. CloudFormation에 amplify 리소스 생성시키는 Stack이 만들어지면서 Cognito UserPool이 생성된다.
 
 3. React Amplify Framework 및 ui library를 설치한다. (Amplify에선 개발자가 편하게 쓰라고 자체 UI library가 존재한다)
