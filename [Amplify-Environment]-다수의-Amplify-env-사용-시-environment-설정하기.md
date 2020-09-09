@@ -1,0 +1,1 @@
+Backend에서 `dev` 와 `prod` 로 나누면서 Front 도 `dev`, `prod` 로 나누기위한 환경설정 방법을 공유
