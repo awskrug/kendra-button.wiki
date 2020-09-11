@@ -4,11 +4,12 @@ Amplify auth update를 통해 Social Login을 설정하는 방법 공유
 
 <br>
 
-# Solution
+# Description
 
 - 아래의 명령어를 순차적으로 실행한다
   - Interactive 하게 출력되는 질문에 대한 답변은 " " 로 표시하였다
 
+<br>
 
 ```bash
 $ amplify auth update
