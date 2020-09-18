@@ -198,3 +198,15 @@ AMPLIFY_AMAZON_CLIENT_ID
 AMPLIFY_AMAZON_CLIENT_SECRET
 
 ```
+
+이제 소셜 환경변수 정보 가져오는 문제는 해결됐다..
+
+그치만 여전히 `dev` CloudFormation stack의 정보를 받아온다..
+
+amplify-console의 이슈 검색을 해보다가 [해결법을 공유한 스레드](https://github.com/aws-amplify/amplify-console/issues/229#issuecomment-552637405)가 있어서 보고 amplify.yml에다가 아래 내용을 넣었다.
+
+`envCache --set stackInfo ""`
+
+그리고 [amplifyPush 스크립트](https://github.com/aws-amplify/amplify-console/blob/master/scripts/amplifyPush.sh) 최신 내용을 커스텀 쉘스크립트파일인 [frontend/kendra-button-front/amplifypush.sh](https://github.com/awskrug/kendra-button/blob/master/frontend/kendra-button-front/amplifypush.sh) 에 업데이트했다.
+
+드디어 빌드에 성공했다..
