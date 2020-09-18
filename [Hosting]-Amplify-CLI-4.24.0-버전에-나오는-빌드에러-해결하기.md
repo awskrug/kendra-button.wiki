@@ -15,6 +15,7 @@ GOOGLE_APP_SECRET
 1. custom한 shell script파일을 만든다.
 
 **amplfypush.sh**
+> 출처: [amplify-console github issue](https://github.com/aws-amplify/amplify-console/issues/206#issuecomment-552548466)
 ```bash
 #!/usr/bin/env bash
 set -e
