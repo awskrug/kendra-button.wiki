@@ -45,9 +45,9 @@ amplifyPush --environment dev
 
 ---
 
-지금까지 무작정 따라했는데, 보니까 백엔드 배포를 위한 스크립트를 하고 있었다.
+~지금까지 무작정 따라했는데, 보니까 백엔드 배포를 위한 스크립트를 하고 있었다.~
 
-나는 이미 백엔드 배포를 완료 했고, 빌드 이미지 안에 amplify pull 을 통해서 숨겨진 amplify 프로젝트를 받아오기만 하면 된다..
+~나는 이미 백엔드 배포를 완료 했고, 빌드 이미지 안에 amplify pull 을 통해서 숨겨진 amplify 프로젝트를 받아오기만 하면 된다..~
 
 amplify 빌드 이미지에서 amplify pull 을 인식하지 못했던 기억을 되살려서..
 
@@ -62,6 +62,10 @@ Build Image setting에서 Amplify CLI 패키지를 추가했다.
 <img width="1046" alt="스크린샷 2020-06-09 오전 2 17 13" src="https://user-images.githubusercontent.com/19166187/84060527-59648e80-a9f7-11ea-8f4d-678cc434fc15.png">
 
 
-그래서 Amplify Discord에 질문을 올렸다. 반응이 없었다.
+그래서 **Amplify Discord**에 질문을 올렸다. 반응이 없었다.
 
-그래서 삽질한 내역을 정리해서 [amplify-console의 issue](https://github.com/aws-amplify/amplify-console/issues/750)에 올렸고 답변을 기다리고 있다.
+그래서 삽질한 내역을 정리해서 [amplify-console의 issue](https://github.com/aws-amplify/amplify-console/issues/750)에 올렸고, 시간이 지나 자체 amplify pull 쉘스크립트를 통해서 amplify의 내용을 받아올 수 있었다.
+- 그에 대한 내용은 [여기서 확인](https://github.com/aws-amplify/amplify-console/issues/750#issuecomment-643393811) 가능.
+
+해당 리포의 Wiki에도 남겼다.
+- [[Amplify Environment] 쉘 스크립트로 Amplify 프로젝트 파일 받아오는 명령](https://github.com/awskrug/kendra-button/wiki/%5BAmplify-Environment%5D-%EC%89%98-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%A1%9C-Amplify-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%8C%8C%EC%9D%BC-%EB%B0%9B%EC%95%84%EC%98%A4%EB%8A%94-%EB%AA%85%EB%A0%B9)
