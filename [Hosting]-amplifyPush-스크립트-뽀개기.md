@@ -1,17 +1,5 @@
 amplify의 환경을 `dev`만 사용하다가 `prod`를 추가를 해서 그에 맞게 배포를 하려다 보니 amplify 배포 스크립트가 말썽이다.
 
-**amplify.yml**
-```yml
-version: 1
-backend:
-  phases:
-    build:
-      commands:
-        - cd frontend/kendra-button-front
-        - chmod +x amplfypush.sh
-        - ./amplfypush.sh -e prod
-```
-
 **frontend/kendra-button-front/amplfypush.sh**
 ```sh
 #!/usr/bin/env bash
@@ -138,7 +126,20 @@ fi
 
 ```
 
-`amplfypush.sh` 파일의 -e (environment) 를 prod로 했는데, amplify build에서는 dev stack의 리소스 정보를 받아온다.
+
+**amplify.yml**
+```yml
+version: 1
+backend:
+  phases:
+    build:
+      commands:
+        - cd frontend/kendra-button-front
+        - chmod +x amplfypush.sh
+        - ./amplfypush.sh -e prod
+```
+
+`amplfypush.sh` 파일의 -e (environment) 를 `prod`로 했는데, amplify build에서는 `dev`의 CloudFormation Stack의 리소스 정보를 받아온다.
 
 ```
 # Executing command: ./amplfypush.sh -e prod
