@@ -178,3 +178,11 @@ backend:
         # - ./amplfypush.sh -e prod
 ...
 ```
+
+이제 아래 에러가 나온다
+```
+auth headless is missing the following inputParams facebookAppIdUserPool, facebookAppSecretUserPool, googleAppIdUserPool, googleAppSecretUserPool
+2020-09-18T13:18:00.265Z [INFO]: Error: auth headless is missing the following inputParams facebookAppIdUserPool, facebookAppSecretUserPool, googleAppIdUserPool, googleAppSecretUserPool
+```
+이 부분은 내가 이전에 겪었던 문제로써, 자체적으로 해결한 사례를 [Wiki 문서([Hosting] Amplify CLI 4.24.0 버전에 나오는 빌드에러 해결하기)](https://github.com/awskrug/kendra-button/wiki/%5BHosting%5D-Amplify-CLI-4.24.0-%EB%B2%84%EC%A0%84%EC%97%90-%EB%82%98%EC%98%A4%EB%8A%94-%EB%B9%8C%EB%93%9C%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)에 공유했었다.
+
