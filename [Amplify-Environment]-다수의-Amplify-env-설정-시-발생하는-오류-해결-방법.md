@@ -33,7 +33,7 @@ $ amplify env list
 
 # Solution
 ## Solution 1
-- `$ amplify env pull —restore` 명령어를 입력하면 물어보지 않음 
+- `$ amplify env pull —-restore` 명령어를 입력하면 물어보지 않음 
   - why?
      - `--restore` flag를 추가하면 **local changes**를 overwrite하기 때문!
      - [References](https://docs.amplify.aws/cli/teams/commands#pull-the-environment-from-the-cloud)
