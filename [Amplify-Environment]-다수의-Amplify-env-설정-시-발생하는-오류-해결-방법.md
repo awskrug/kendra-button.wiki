@@ -32,7 +32,7 @@ $ amplify env list
 <br>
 
 # Solution
-
+## Solution 1
 - `$ amplify env pull —restore` 명령어를 입력하면 물어보지 않음 
   - why?
      - `--restore` flag를 추가하면 **local changes**를 overwrite하기 때문!
@@ -41,3 +41,11 @@ $ amplify env list
   - why?
     - overwrite 된 localchanges가 적용되기 때문!
 
+## Solution 2
+Solution 1은 `amplify env checkout {prod}` -> `amplify env pull —-restore` 의 두 번의 CLI 명령이 필요한데,
+아래 명령 하나로 checkout과 local changes overwrite 를 한 번에 해 주는 명령을 발견했다.
+```
+amplify env checkout dev --restore
+(or)
+amplify env checkout prod --restore
+```
