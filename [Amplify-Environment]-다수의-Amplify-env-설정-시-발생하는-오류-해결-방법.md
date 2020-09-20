@@ -25,7 +25,7 @@ $ amplify env list
 ```
 
 - Amplify env가 **prod** 로 checkout 된 상태에서
-  - `$ amplify pull —appId {appId} —envName prod` 명령어를 입력하면
+  - `$ amplify pull -—appId {appId} —-envName prod` 명령어를 입력하면
   - 마치 처음 amplify auth 설정을 하는 것 처럼 
     - `Enter your Facebook App ID for your identity pool:` 메시지가 출력됨
 
