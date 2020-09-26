@@ -99,6 +99,9 @@ Current Environment: dev
 
 ## Assign New Customized Policy to PreSignUp Lambda Trigger
 **frontend/kendra-button-front/amplify/backend/function/kendrabuttonauthPreSignup/kendrabuttonauthPreSignup-cloudformation-template.json**
+- Add `cognito-idp:ListUsers`, `cognito-idp:AdminLinkProviderForUser` Permission
+- Import `kendraUserPoolIdDev` via CloudFormation's syntax "Fn::ImportValue"
+- This is action to use [`listUsers`](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/CognitoIdentityServiceProvider.html#listUsers-property), [`adminLinkProviderForUser`](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/CognitoIdentityServiceProvider.html#adminLinkProviderForUser-property) method in `CognitoIdentityServiceProvider` class.
 
 ```json
 Resources -> lambdaexecutionpolicy -> Properties ->
@@ -169,3 +172,7 @@ Current Environment: dev
 | Function | kendrabuttonauthPreSignup | Update    | awscloudformation |
 ? Are you sure you want to continue? Yes
 ```
+
+## Add code to `PreSignUp` Lambda Trigger
+
+[**amplify/backend/function/kendrabuttonauthPreSignup/src/custom.js**](https://github.com/awskrug/kendra-button/blob/frontend-dev/frontend/kendra-button-front/amplify/backend/function/kendrabuttonauthPreSignup/src/custom.js)
