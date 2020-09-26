@@ -59,13 +59,13 @@ Using service: Cognito, provided by: awscloudformation
   
  You've opted to allow users to authenticate via Facebook.  If you haven't already, you'll need to go to https://developers.facebook.com and create an App ID. 
  
- Enter your Facebook App ID for your OAuth flow:  617455608864309
- Enter your Facebook App Secret for your OAuth flow:  5da4d125944bd8ca5634d1708a422acb
+ Enter your Facebook App ID for your OAuth flow:  ____
+ Enter your Facebook App Secret for your OAuth flow:  ____
   
  You've opted to allow users to authenticate via Google.  If you haven't already, you'll need to go to https://developers.google.com/identity and create an App ID. 
  
- Enter your Google Web Client ID for your OAuth flow:  142628492668-1v65r5o99aturd4dvgmmslkh78bi3fr7.apps.googleusercontent.com
- Enter your Google Web Client Secret for your OAuth flow:  dXtADx0tR-94q-ETdL_naf8J
+ Enter your Google Web Client ID for your OAuth flow:  ____
+ Enter your Google Web Client Secret for your OAuth flow:  ____
 Succesfully updated the Lambda function locally
 Successfully updated resource kendrabuttonauth locally
 
@@ -105,59 +105,59 @@ Current Environment: dev
 
 ```json
 Resources -> lambdaexecutionpolicy -> Properties ->
-			"PolicyDocument": {
-					"Version": "2012-10-17",
-					"Statement": [
-						{
-							"Effect": "Allow",
-							"Action": [
-								"logs:CreateLogGroup",
-								"logs:CreateLogStream",
-								"logs:PutLogEvents"
-							],
-							"Resource": {
-								"Fn::Sub": [
-									"arn:aws:logs:${region}:${account}:log-group:/aws/lambda/${lambda}:log-stream:*",
-									{
-										"region": {
-											"Ref": "AWS::Region"
-										},
-										"account": {
-											"Ref": "AWS::AccountId"
-										},
-										"lambda": {
-											"Ref": "LambdaFunction"
-										}
-									}
-								]
-							}
-						},
-						{
-							"Effect": "Allow",
-							"Action": [
-								"cognito-idp:ListUsers",
-								"cognito-idp:AdminLinkProviderForUser"
-							],
-							"Resource": {
-								"Fn::Sub": [
-									"arn:aws:cognito-idp:${region}:${account}:userpool/${userpoolid}",
-									{
-										"region": {
-											"Ref": "AWS::Region"
-										},
-										"account": {
-											"Ref": "AWS::AccountId"
-										},
-										"userpoolid": {
-											"Fn::ImportValue": "kendraUserPoolIdDev"
-										}
-									}
-								]
-							}
-						}
-					]
-				}
-			}
+"PolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Action": [
+          "logs:CreateLogGroup",
+          "logs:CreateLogStream",
+          "logs:PutLogEvents"
+        ],
+        "Resource": {
+          "Fn::Sub": [
+            "arn:aws:logs:${region}:${account}:log-group:/aws/lambda/${lambda}:log-stream:*",
+            {
+              "region": {
+                "Ref": "AWS::Region"
+              },
+              "account": {
+                "Ref": "AWS::AccountId"
+              },
+              "lambda": {
+                "Ref": "LambdaFunction"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "Effect": "Allow",
+        "Action": [
+          "cognito-idp:ListUsers",
+          "cognito-idp:AdminLinkProviderForUser"
+        ],
+        "Resource": {
+          "Fn::Sub": [
+            "arn:aws:cognito-idp:${region}:${account}:userpool/${userpoolid}",
+            {
+              "region": {
+                "Ref": "AWS::Region"
+              },
+              "account": {
+                "Ref": "AWS::AccountId"
+              },
+              "userpoolid": {
+                "Fn::ImportValue": "kendraUserPoolIdDev"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
 ```
 
 ## Add code to `PreSignUp` Lambda Trigger
