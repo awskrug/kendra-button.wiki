@@ -160,6 +160,10 @@ Resources -> lambdaexecutionpolicy -> Properties ->
 			}
 ```
 
+## Add code to `PreSignUp` Lambda Trigger
+
+[**amplify/backend/function/kendrabuttonauthPreSignup/src/custom.js**](https://github.com/awskrug/kendra-button/blob/frontend-dev/frontend/kendra-button-front/amplify/backend/function/kendrabuttonauthPreSignup/src/custom.js)
+
 **amplify function push**
 
 ```
@@ -173,6 +177,3 @@ Current Environment: dev
 ? Are you sure you want to continue? Yes
 ```
 
-## Add code to `PreSignUp` Lambda Trigger
-
-[**amplify/backend/function/kendrabuttonauthPreSignup/src/custom.js**](https://github.com/awskrug/kendra-button/blob/frontend-dev/frontend/kendra-button-front/amplify/backend/function/kendrabuttonauthPreSignup/src/custom.js)
